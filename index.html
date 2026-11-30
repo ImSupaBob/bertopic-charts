@@ -2108,10 +2108,10 @@ html[data-visualize-page-inline-inset] &gt; body { padding-inline: var(--page-co
 
     if (view === &quot;documents&quot;) {
       layout.legend = {
-        orientation: &quot;h&quot;, x: 0, y: -.16, xanchor: &quot;left&quot;, yanchor: &quot;top&quot;,
+        orientation: &quot;h&quot;, x: 0, y: 0, yref: &quot;container&quot;, xanchor: &quot;left&quot;, yanchor: &quot;bottom&quot;,
         font: { size: Math.max(11, base - 2), color: ink }
       };
-      layout.margin.b = small ? 155 : 104;
+      layout.margin.b = small ? 270 : 172;
       layout.xaxis = { ...layout.xaxis, title: { text: &quot;UMAP 1&quot; }, visible: true, showgrid: true };
       layout.yaxis = { ...layout.yaxis, title: { text: &quot;UMAP 2&quot; }, visible: true, showgrid: true };
       for (const trace of data) {
